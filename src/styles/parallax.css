@@ -7,3 +7,27 @@
     grid-area: stack;
     width: 100%;
 }
+
+.background {
+    z-index: 1;
+}
+
+.glasses {
+    z-index: 3;
+}
+
+.backgroundBlur {
+    z-index: 2;
+    filter: blur(10px);
+
+    transform: scale(1.2);
+    transform-origin: center;
+
+    mask-image: url("../assets/Glasses.Mask.png");
+    mask-size: 100% auto;
+    mask-repeat: no-repeat;
+
+    -webkit-mask-image: url("../assets/Glasses.Mask.png");
+    -webkit-mask-size: 100% auto;
+    -webkit-mask-repeat: no-repeat;
+}

@@ -1,6 +1,5 @@
 import { motion, useScroll, useTransform } from "motion/react";
 import "./App.css";
-import glassesMask from "./assets/Glasses.Mask.png";
 import glasses from "./assets/Glasses.png";
 import background from "./assets/nature_background.jpg";
 import "./styles/parallax.css";
@@ -17,9 +16,8 @@ function App() {
     return (
         <>
             <div className="parallax">
-                <motion.img className="glassesMask" src={glassesMask} alt="Mask" style={{ y: glassesY }} />
-
                 <motion.img className="background" src={background} alt="Background" style={{ y: bgY }} />
+                <motion.img className="backgroundBlur" src={background} alt="Background" style={{ y: glassesY }} />
                 <motion.img className="glasses" src={glasses} alt="Glasses" style={{ y: glassesY }} />
             </div>
             <div className="content">
