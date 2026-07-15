@@ -1,0 +1,9 @@
+.parallax {
+    display: grid;
+    grid-template-areas: stack;
+}
+
+.parallax > * {
+    grid-area: stack;
+    width: 100%;
+}
