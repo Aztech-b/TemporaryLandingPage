@@ -8,10 +8,7 @@ import "./styles/parallax.css";
 function App() {
     const { scrollY } = useScroll();
 
-    // const springConfig = { damping: 15, stiffness: 100, mass: 0.2 };
-
     const glassesY = useTransform(scrollY, [0, 1000], [0, 500], { clamp: true });
-
     const bgY = useTransform(scrollY, [0, 1000], [0, 300], { clamp: true });
 
     return (
